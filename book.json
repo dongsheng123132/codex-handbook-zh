@@ -1,0 +1,11 @@
+{
+  "tool": "codex",
+  "name": "Codex CLI",
+  "icon": "⌨️",
+  "blurb": "OpenAI 官方命令行 AI 编程工具，国内可用、不用登录 OpenAI",
+  "keywords": ["Codex 中文教程", "Codex CLI 安装", "OpenAI Codex 国内", "codex 闪退 怎么装"],
+  "repo": "codex-handbook-zh",
+  "from": "codex",
+  "blue": { "file": "蓝皮书-入门.md", "title": "Codex 蓝皮书 · 安装配置入门" },
+  "red":  { "file": "红皮书-进阶.md", "title": "Codex 红皮书 · 进阶实战与变现" }
+}
